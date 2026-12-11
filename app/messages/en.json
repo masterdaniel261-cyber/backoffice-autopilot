@@ -1,0 +1,13 @@
+{
+  "Navigation": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "meetings": "Meetings",
+    "tasks": "Tasks",
+    "quotes": "Quotes",
+    "expenses": "Expenses",
+    "subscriptions": "Subscriptions",
+    "add": "+ Add",
+    "logout": "Logout"
+  }
+}
